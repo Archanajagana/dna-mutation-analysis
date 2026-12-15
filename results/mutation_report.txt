@@ -1,0 +1,15 @@
+DNA MUTATION ANALYSIS REPORT
+================================
+Reference DNA: ATGCTAGCTAGCTACG
+Sample DNA: ATGCTAGATAGCTACG
+Reference nucleotide counts:
+{'A': 4, 'T': 4, 'G': 4, 'C': 4}
+Sample nucleotide counts:
+{'A': 5, 'T': 4, 'G': 4, 'C': 3}
+Reference GC content: 50.00%
+Sample GC content: 43.75%
+Total mutations: 1
+Mutation summary:
+{'Substitution': 1}
+Individual mutation results:
+{'Position': np.int64(8), 'Type': 'Substitution', 'Reference': 'C', 'Sample': 'A'}
